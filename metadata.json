@@ -1,0 +1,5 @@
+{
+  "name": "Patient Dashboard",
+  "description": "An Android-style dashboard for tracking daily patient stats and revenue with Excel export capabilities.",
+  "requestFramePermissions": []
+}
